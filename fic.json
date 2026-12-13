@@ -1,0 +1,7 @@
+{
+  "name": "github-aks-demo-main",
+  "issuer": "https://token.actions.githubusercontent.com",
+  "subject": "repo:seunekunkoya/aks-terraform-helm:ref:refs/heads/main",
+  "description": "GitHub Actions OIDC for main branch",
+  "audiences": ["api://AzureADTokenExchange"]
+}
